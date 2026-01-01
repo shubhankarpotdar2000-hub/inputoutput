@@ -1,0 +1,27 @@
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="card h-100">
+            <div class="card-header text-center">
+                {{movie.title}}
+            </div>
+            <div class="card-body text-center">
+          <img
+                 class="img-fluid rounded h-100"
+            [src]="movie.poster"
+           />
+        </div>
+
+        <div class="card-footer">
+           releaseYear: {{movie.releaseYear}} 
+           rating: {{movie.rating}}
+           movie: {{movie.genre}}
+        </div>
+
+        <div class="d-flex justify-content-between">
+            <button class="btn btn-primary btn-sm">Edit</button>
+            <button class="btn btn-danger btn-sm">Delete</button>
+        </div>
+        </div>
+    </div>
+</div>
